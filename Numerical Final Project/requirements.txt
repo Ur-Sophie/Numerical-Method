@@ -1,0 +1,8 @@
+# =========================
+# FILE: requirements.txt
+# =========================
+
+customtkinter
+numpy
+sympy
+matplotlib
